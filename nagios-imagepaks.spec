@@ -1,7 +1,7 @@
 Summary:	Nagios Image Packs
 Name:		nagios-imagepaks
 Version:	1.0
-Release:	6
+Release:	7
 License:	Open Source
 Group:		Networking/WWW
 URL:		https://www.nagios.org/download/extras.php
